@@ -146,14 +146,13 @@ h1 em{font-style:italic;color:var(--gold-soft)}
     <button class="again" id="again">Wrap it again</button>
   </section>
 </main>
-<footer class="footer">made with <b>♥</b> by <b>Fo</b> · December 2026</footer>
+<footer class="footer">made with <b>♥</b> · December 2026</footer>
 <canvas id="confetti" aria-hidden="true"></canvas>
 
 <script>
 (function(){
   var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* snowfall */
   var snow=document.getElementById('snow'),sx=snow.getContext('2d'),flakes=[];
   function sizeSnow(){snow.width=innerWidth;snow.height=innerHeight}
   sizeSnow();addEventListener('resize',sizeSnow);
@@ -168,7 +167,6 @@ h1 em{font-style:italic;color:var(--gold-soft)}
   }
   drawSnow();
 
-  /* gift opening */
   var gift=document.getElementById('gift'),reveal=document.getElementById('reveal'),hint=document.getElementById('hint'),opened=false;
   function playJingle(){
     if(reduce)return;
