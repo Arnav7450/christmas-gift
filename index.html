@@ -29,7 +29,7 @@ body{
   -webkit-tap-highlight-color:transparent; overflow-x:hidden;
 }
 body::after{content:"";position:fixed;inset:0;z-index:9;pointer-events:none;
-  background:radial-gradient(120% 100% at 50% 40%, transparent 55%, rgba(2,8,23,.55) 100%)}
+  background:radial-gradient(120% 100% at 50% 40%, transparent 55%, rgba(2,8,23,.42) 100%)}
 .sky{position:fixed;inset:0;pointer-events:none;z-index:0}
 .star{position:absolute;border-radius:50%;background:#fff;animation:twinkle linear infinite}
 @keyframes twinkle{0%,100%{opacity:.15}50%{opacity:.9}}
@@ -104,7 +104,7 @@ h1 em{font-family:'Fraunces',serif;font-style:italic;font-weight:500;letter-spac
 .opened .lid{transform:translate3d(2rem,-6.4rem,0) rotate(54deg) scale(.92);opacity:0}
 .opened .shine{display:none}
 .opened .box{animation:none}
-.hint{margin-top:1.3rem;font-family:'Bebas Neue',sans-serif;font-size:.92rem;letter-spacing:.26em;color:#dcecff;opacity:0;animation:pulse 2.4s ease 1.7s infinite}
+.hint{margin-top:1.3rem;font-family:'Bebas Neue',sans-serif;font-size:.95rem;letter-spacing:.26em;color:#f2f8ff;text-shadow:0 1px 10px rgba(2,8,23,.9),0 0 14px rgba(56,189,248,.45);opacity:0;animation:pulse 2.4s ease 1.7s infinite}
 .reveal{
   position:relative;z-index:6; max-width:26.5rem;width:100%;
   margin-top:1.1rem;padding:1.7rem 1.5rem 1.6rem;border-radius:1.15rem;
@@ -117,7 +117,7 @@ h1 em{font-family:'Fraunces',serif;font-style:italic;font-weight:500;letter-spac
 .reveal .star{font-size:1.8rem}
 .reveal h2{font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:1.9rem;letter-spacing:.04em;margin:.45rem 0 .6rem;color:var(--ice);text-shadow:0 0 16px rgba(56,189,248,.45)}
 .reveal .msg{color:var(--ink);font-size:.94rem;line-height:1.78}
-.reveal .sign{margin-top:.8rem;color:#a8bde4;font-size:.84rem}
+.reveal .sign{margin-top:.8rem;color:#c3d2ee;font-size:.84rem}
 .dip{margin-top:1.25rem;padding-top:1.15rem;border-top:1px dashed rgba(125,211,252,.28)}
 .dip h3{font-family:'Bebas Neue',sans-serif;font-size:.95rem;letter-spacing:.26em;color:var(--electric);margin-bottom:.95rem}
 .minis{display:flex;justify-content:center;gap:.9rem}
@@ -149,7 +149,7 @@ h1 em{font-family:'Fraunces',serif;font-style:italic;font-weight:500;letter-spac
   background:transparent;color:var(--ice);font-family:inherit;font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;cursor:pointer;transition:background .2s ease;
 }
 .again:hover{background:rgba(56,189,248,.14)}
-.footer{position:relative;z-index:2;padding:1.6rem 0 2.2rem;color:#a8bde4;font-size:.76rem;letter-spacing:.08em}
+.footer{position:relative;z-index:2;padding:1.6rem 0 2.2rem;color:#c3d2ee;font-size:.78rem;letter-spacing:.08em}
 .footer b{color:var(--electric);font-weight:500}
 .toast{position:fixed;left:50%;bottom:2rem;transform:translateX(-50%);background:rgba(7,18,48,.96);border:1px solid var(--line);color:var(--ice);padding:.65rem 1.15rem;border-radius:999px;font-size:.85rem;z-index:20;opacity:0;pointer-events:none;transition:opacity .4s ease;white-space:nowrap}
 .toast.show{opacity:1}
@@ -158,7 +158,7 @@ h1 em{font-family:'Fraunces',serif;font-style:italic;font-weight:500;letter-spac
 .shooting::after{content:"";position:absolute;right:0;top:.8rem;width:11px;height:11px;border-radius:50%;background:#fff;box-shadow:0 0 12px 3px rgba(56,189,248,.95)}
 @keyframes shoot{0%{opacity:0;transform:translate(0,0) rotate(22deg)}6%{opacity:1}42%{opacity:1}100%{opacity:0;transform:translate(118vw,56vh) rotate(22deg)}}
 @keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
-@keyframes pulse{0%,100%{opacity:.55}50%{opacity:1}}
+@keyframes pulse{0%,100%{opacity:.72}50%{opacity:1}}
 @keyframes glow{0%{opacity:0;transform:translateX(-50%) scale(.4)}55%{opacity:1}100%{opacity:0;transform:translateX(-50%) scale(1.7)}}
 @keyframes card{from{opacity:0;transform:translateY(20px) scale(.94)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){
