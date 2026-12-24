@@ -6,7 +6,7 @@
 <title>Merry Cringemas 💀</title>
 <meta name="description" content="a gift. unfortunately.">
 <meta property="og:title" content="a gift. unfortunately. 🎁💀">
-<meta property="og:description" content="open the gift, chutiye. 🖕💀">
+<meta property="og:description" content="made this instead of studying. it's cursed 💀">
 <meta name="theme-color" content="#020817">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💀</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -160,6 +160,23 @@ h1 .glitchy{display:inline-block;color:var(--electric);animation:flicker 3.2s st
   background:transparent;color:var(--ice);font-family:inherit;font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;cursor:pointer;transition:background .2s ease;
 }
 .again:hover{background:rgba(56,189,248,.14)}
+.gallery{margin:3.5rem 2rem 0;text-align:center;position:relative;z-index:2}
+.gallery h3,.cinema h3{font-family:'Comic Sans MS','Chalkboard SE','Segoe Print',cursive;font-size:1.15rem;font-weight:700;color:var(--electric);letter-spacing:.02em;text-transform:none;margin-bottom:.35rem}
+.gnote,.fnote{font-size:.74rem;color:var(--dim);margin-bottom:.9rem}
+.abuseBtn{font-family:'Comic Sans MS','Chalkboard SE',cursive;font-size:1rem;font-weight:700;color:#fff;background:linear-gradient(135deg,#e11d48,#f59e0b);border:none;border-radius:.9rem;padding:.8rem 1.4rem;cursor:pointer;box-shadow:0 10px 30px rgba(225,29,72,.35);margin:0 0 1.3rem;animation:wob 2.4s ease-in-out infinite}
+.abuseBtn:hover{filter:brightness(1.12)}
+@keyframes wob{0%,100%{transform:rotate(-1.5deg)}50%{transform:rotate(1.5deg)}}
+.marq{overflow:hidden;border:1px solid rgba(96,165,250,.22);border-radius:14px;background:rgba(10,20,40,.45);padding:1rem 0}
+.lane{display:flex;gap:1.1rem;align-items:flex-end;width:max-content;animation:marq 30s linear infinite;will-change:transform}
+.marq:hover .lane{animation-play-state:paused}
+@keyframes marq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.lane{animation:none}}
+.lane img{height:140px;width:auto;border-radius:10px;border:1px solid rgba(96,165,250,.3);display:block}
+.lane figcaption{font-size:.66rem;letter-spacing:.06em;color:#8fc6ff;margin-top:.45rem}
+.cinema{max-width:640px;margin:2.6rem auto 0}
+.tv{position:relative;padding-top:56.25%;border-radius:14px;overflow:hidden;border:1px solid rgba(96,165,250,.35);box-shadow:0 18px 50px rgba(0,0,0,.45)}
+.tv iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.muteBtn{position:fixed;top:.9rem;left:.9rem;z-index:60;font-size:1.15rem;padding:.45rem .6rem;border-radius:.7rem;border:1px solid rgba(125,211,252,.4);background:rgba(10,20,40,.7);cursor:pointer;color:#fff}
 .footer{position:relative;z-index:2;padding:1.6rem 0 2.2rem;color:#c3d2ee;font-size:.78rem;letter-spacing:.08em}
 .footer b{color:var(--electric);font-weight:500}
 .toast{position:fixed;left:50%;bottom:2rem;transform:translateX(-50%);background:rgba(7,18,48,.96);border:1px solid var(--line);color:var(--ice);padding:.65rem 1.15rem;border-radius:999px;font-size:.85rem;z-index:20;opacity:0;pointer-events:none;transition:opacity .4s ease;white-space:nowrap}
@@ -216,9 +233,9 @@ h1 .glitchy{display:inline-block;color:var(--electric);animation:flicker 3.2s st
 <canvas id="snow" aria-hidden="true"></canvas>
 
 <main class="stage">
-  <p class="eyebrow">CHRISTMAS · NO HESITATION · NO GRASS</p>
+  <p class="eyebrow">made at 3am by someone who should be studying</p>
   <h1>MERRY <span class="glitchy">CRINGEMAS</span> 🖕💀</h1>
-  <p class="lede" id="lede">This site exists to roast your dumb ass. The gift is cursed, the sounds are loud, and your aura is already in the negatives. Tap the box, <b>bc</b>.</p>
+  <p class="lede" id="lede">i made this instead of studying for my maths exam. the gift is cursed, the sounds are obnoxious, and honestly so is this website. tap the box, see what happens.</p>
 
   <div class="gift-wrap" id="gift" role="button" tabindex="0" aria-label="Open your gift">
     <div class="box">
@@ -228,21 +245,12 @@ h1 .glitchy{display:inline-block;color:var(--electric);animation:flicker 3.2s st
       <div class="burst"></div>
     </div>
   </div>
-  <p class="hint" id="hint">TAP IT OR STAY MID. 🖕</p>
+  <p class="hint" id="hint">tap it. or don't. see if i care 🖕</p>
 
   <section class="reveal" id="reveal" hidden>
     <div class="star">💀</div>
     <h2 id="msgTitle">MERRY CRINGEMAS</h2>
-    <p class="msg" id="msgBody">You survived 2026 by doing jack shit. Peak NPC performance. Santa noticed and he is not proud, bc. Now pick a box before I block you.</p>
-    <div class="dip">
-      <h3>CHRISTMAS GACHA — PICK, CHUTIYE</h3>
-      <div class="minis" id="minis">
-        <button class="mini" data-i="0" aria-label="Mystery box 1">🎁</button>
-        <button class="mini" data-i="1" aria-label="Mystery box 2">🎁</button>
-        <button class="mini" data-i="2" aria-label="Mystery box 3">🎁</button>
-      </div>
-      <p class="fortune" id="fortune">Each one hides a cursed prediction, chutiye.</p>
-    </div>
+    <p class="msg" id="msgBody">congrats, you actually opened it. that says a lot about your decision making. anyway the gift is nothing. the sounds were the gift. scroll down, i left memes.</p>
     <div class="share">
       <h3>RUIN A FRIEND'S DAY TOO</h3>
       <div class="sharerow">
@@ -254,7 +262,26 @@ h1 .glitchy{display:inline-block;color:var(--electric);animation:flicker 3.2s st
     <button class="again" id="again">wrap it again (coward)</button>
   </section>
 </main>
-<footer class="footer">made with <b>🖕 and zero remorse</b> · december 2026</footer>
+
+  <section class="gallery">
+    <h3>the meme pit</h3>
+    <p class="gnote">real memes, found at 2am. unfortunately.</p>
+    <button class="abuseBtn" id="abuse" type="button">press for free abuse 🖕🔊</button>
+    <div class="marq"><div class="lane">
+      <figure><img src="memes/0cNnzDv9oNUL2zRtRF.gif" alt="christmas cat meme" loading="lazy"><figcaption>this is you btw</figcaption></figure>
+      <figure><img src="memes/YUGyFUEeyYtE1K2GZj.gif" alt="merry crisis" loading="lazy"><figcaption>merry crisis tbh</figcaption></figure>
+      <figure><img src="memes/9kDThZKvU2omQ9HKY1.gif" alt="navidad meme" loading="lazy"><figcaption>the group chat when you type</figcaption></figure>
+      <figure><img src="memes/eCAiyblchQiVwSiiFk.gif" alt="jolly meme" loading="lazy"><figcaption>your aura leaving in real time</figcaption></figure>
+      <figure><img src="memes/RcEMr0uiigWcHUTF8l.gif" alt="winter meme" loading="lazy"><figcaption>me watching you tap around</figcaption></figure>
+    </div></div>
+    <div class="cinema">
+      <h3>cringe cinema</h3>
+      <div class="tv"><iframe src="https://www.youtube-nocookie.com/embed/jXUqaVIhQrc?rel=0" title="bass boosted jingle bells" loading="lazy" allowfullscreen allow="encrypted-media; picture-in-picture"></iframe></div>
+      <p class="fnote">couldn&#39;t afford a real gift so here&#39;s bass boosted jingle bells. it will live in your head till march. do not blame me.</p>
+    </div>
+  </section>
+
+<footer class="footer">made at 3am instead of studying · <b>zero remorse</b> · december 2026</footer>
 <canvas id="fx" aria-hidden="true"></canvas>
 <div class="aura" id="aura" aria-hidden="true">AURA: -9999</div>
 
@@ -269,7 +296,7 @@ var who=(params.get('to')||params.get('name')||'').trim().slice(0,24);
 if(who){
   document.getElementById('msgTitle').textContent='MERRY CRINGEMAS, '+who.toUpperCase();
   document.getElementById('lede').innerHTML='';
-  document.getElementById('lede').textContent='Someone made this for you, '+who+'. It is cursed, it is loud, and it will roast your ass specifically. Tap the box, bc.';
+  document.getElementById('lede').textContent='someone made this for you, '+who+'. no idea why. they clearly lost a bet. tap the box.';
 }
 
 /* starfield */
@@ -355,34 +382,29 @@ function trombone(){ /* sad trombone */
 }
 function bonk(){tone(240,0,.18,'square',.2,90)}
 function pop(){tone(300+Math.random()*500,0,.14,'square',.07)}
-function play(fn){try{fn()}catch(e){}}
+var audioOn=true,voiceOn=true;
+function play(fn){try{if(audioOn)fn()}catch(e){}}
+function say(t){
+  if(!voiceOn||!window.speechSynthesis)return;
+  try{
+    speechSynthesis.cancel();
+    var u=new SpeechSynthesisUtterance(t);
+    var vs=speechSynthesis.getVoices(),v=null;
+    for(var i=0;i<vs.length;i++){if(/en-IN|hi-IN/i.test(vs[i].lang)){v=vs[i];break}}
+    if(!v)v=vs[0];
+    if(v)u.voice=v;
+    u.pitch=0.8+Math.random()*0.35;
+    u.rate=1+Math.random()*0.15;
+    u.volume=1;
+    speechSynthesis.speak(u);
+  }catch(e){}
+}
 
-/* cursed predictions */
-var FORTUNES=[
-  'You will procrastinate like a chutiya until March. Tradition.',
-  'L + ratio + no bitches + merry christmas. 🖕',
-  'You will open the fridge 9 times, bc. The food will still not change.',
-  'Someone will leave you on delivered. You deserved it, honestly.',
-  'Your bed will win at 11:03 PM. Fight back, coward.',
-  'The group chat will go silent when you type. Even they know.',
-  'Skill issue detected. Santa filed a damn complaint.',
-  'The algorithm knows what you did at 2 AM, chutiye.',
-  'You will survive Monday. Tuesday is a different beast, bastard.',
-  'Your last braincell quit. No notice period, no goodbye.',
-  'Touch grass forecast: 0%. Even the grass said nikal.',
-  'You will copy homework till March. It is tradition, bc.',
-  '2027 will treat you like an NPC until you lock in, bc.',
-  'You will lose a 1v1 to a kid half your size. Skill issue.',
-  'No bitches detected in your area. Merry christmas though.'
-];
-var picks=FORTUNES.slice();
-for(var k=picks.length-1;k>0;k--){var m=Math.floor(Math.random()*(k+1));var tmp=picks[k];picks[k]=picks[m];picks[m]=tmp}
-picks=picks.slice(0,3);
 
 /* gift open: first tap is a troll */
 var gift=document.getElementById('gift'),reveal=document.getElementById('reveal'),hint=document.getElementById('hint');
 var opened=false,trolled=false;
-var TROLLS=['tap kya kar raha hai bc. skill issue 💀','nahi hoga. tap again, chutiye.','that tap was mid as hell. one more.','denied. nikal, fursat mein nikal 🖕'];
+var TROLLS=['nope lol. tap again','skill issue fr. one more','again?? ok respect the persistence. still no','fine. you are annoying enough to deserve this'];
 var trollN=0;
 var toast=document.createElement('div');toast.className='toast';toast.id='toast';document.body.appendChild(toast);
 function showToast(t){toast.textContent=t;toast.classList.add('show');clearTimeout(showToast.t);showToast.t=setTimeout(function(){toast.classList.remove('show')},2600)}
@@ -391,7 +413,7 @@ function openGift(){
   if(!trolled){
     trolled=true;
     gift.classList.add('shaking');bonk();
-    showToast(TROLLS[trollN++%TROLLS.length]);
+    var tl=TROLLS[trollN++%TROLLS.length];showToast(tl);say(tl);
     setTimeout(function(){gift.classList.remove('shaking')},720);
     return;
   }
@@ -406,7 +428,9 @@ function openGift(){
     document.body.classList.add('flash');
     if(!reduce)document.body.classList.add('rumble');
     play(boom);setTimeout(function(){play(airhorn)},250);
+    setTimeout(function(){say('congrats. the gift is disappointment. as expected')},400);
     spawnConfetti(170);
+    setTimeout(function(){say('you have been banned from christmas. reason: you')},900);
     setTimeout(function(){
       document.body.classList.remove('flash','rumble');
       showBanned(function(){
@@ -420,32 +444,14 @@ function openGift(){
 gift.addEventListener('click',openGift);
 gift.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();openGift()}});
 
-/* gacha */
-var minis=[].slice.call(document.querySelectorAll('.mini')),fortune=document.getElementById('fortune'),openedCount=0;
-var trollFx=[boom,error,trombone,bonk,airhorn,pop];
-minis.forEach(function(btn){
-  btn.addEventListener('click',function(){
-    var idx=+btn.dataset.i;
-    if(!btn.classList.contains('gone')){
-      btn.classList.add('gone');btn.textContent='📜';openedCount++;
-      play(trollFx[Math.floor(Math.random()*trollFx.length)]);
-      var r=btn.getBoundingClientRect();
-      if(!reduce)spawnSpark(r.left+r.width/2,r.top+r.height/2);
-    }
-    fortune.classList.remove('show');void fortune.offsetWidth;
-    fortune.textContent=picks[idx];fortune.classList.add('show');
-    if(openedCount===3)setTimeout(function(){fortune.textContent='That is everything, bc. Aura: -9999. Merry fucking Cringemas. 🎄🖕';fortune.classList.add('show')},2200);
-  });
-});
-
 /* achievements (do nothing, win nothing) */
 var ACH=[
-  'did jack shit. unlocked anyway.',
-  'read a popup, wasted aura. -100.',
-  'touched the screen. still no grass, chutiye.',
-  'opened a website. born bastard.',
-  'survived 2026. the bar was in hell.',
-  'found a useless easter egg. congrats, bc.'
+  'did nothing. achievement anyway.',
+  'read a popup. aura -100.',
+  'touched the screen. bold move.',
+  'opened a website. incredible.',
+  'survived 2026. barely.',
+  'found a hidden thing. nerd.'
 ];
 var ach=document.createElement('div');ach.className='ach';ach.id='ach';ach.innerHTML='<b>achievement unlocked</b><span id="achText"></span>';document.body.appendChild(ach);
 var achN=0;
@@ -468,9 +474,9 @@ if(!reduce)setInterval(function(){auraV-=Math.floor(Math.random()*180+20);auraEl
 var frnd=document.getElementById('friendName'),mk=document.getElementById('mkLink');
 mk.addEventListener('click',function(){
   var n=frnd.value.trim().slice(0,24);
-  if(!n){showToast('type a name, chutiye');return}
+  if(!n){showToast('type a name, im not a mind reader');return}
   var link=location.origin+location.pathname+'?to='+encodeURIComponent(n);
-  var done=function(){showToast('link copied. go ruin their day, bc 🖕')};
+  var done=function(){showToast('copied. go be evil 🖕')};
   if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(link).then(done,function(){window.prompt('Copy this link:',link)})}
   else{window.prompt('Copy this link:',link)}
 });
@@ -485,7 +491,7 @@ function spawnStar(){
   el.addEventListener('click',function(){
     if(caught)return;caught=true;el.remove();
     spawnSpark(innerWidth*.25,innerHeight*.22);spawnSpark(innerWidth*.6,innerHeight*.3);
-    play(boom);showToast('wish denied, bc. skill issue. 🖕');
+    play(boom);showToast('wish denied lol. skill issue 🖕');
   });
   setTimeout(function(){el.remove()},3400);
 }
@@ -494,12 +500,12 @@ if(!reduce){(function loop(){setTimeout(function(){spawnStar();loop()},9000+Math
 /* banned from christmas overlay */
 function showBanned(next){
   var ov=document.createElement('div');ov.className='banned';
-  ov.innerHTML='<div class="card"><h2>BANNED FROM CHRISTMAS 🖕💀</h2><p class="why">Reason: being mid as hell all year. Evidence: your entire 2026. Santa reviewed the file and said \"nikal bc\".</p><button class="appeal">appeal the ban</button><p class="verdict"></p></div>';
+  ov.innerHTML='<div class="card"><h2>BANNED FROM CHRISTMAS 🖕💀</h2><p class="why">vibes were off all year. santa checked twice and was disappointed both times.</p><button class="appeal">appeal the ban</button><p class="verdict"></p></div>';
   document.body.appendChild(ov);
   requestAnimationFrame(function(){ov.classList.add('show')});
   error();
   ov.querySelector('.appeal').addEventListener('click',function(){
-    ov.querySelector('.verdict').textContent='APPEAL DENIED. INSTANTLY. 🖕';
+    ov.querySelector('.verdict').textContent='appeal denied. sorry not sorry 🖕';say('appeal denied. obviously');
     play(trombone);
     setTimeout(function(){ov.classList.remove('show');setTimeout(function(){ov.remove()},350);next()},1400);
   });
@@ -509,7 +515,7 @@ function showBanned(next){
 var errCount=0,errMax=4;
 function spawnErr(){
   if(errCount>=errMax)return;errCount++;
-  var msgs=['Christmas.exe has stopped responding, bc.','aura.dll not found. personality reinstall failed.','grass.exe was never installed, chutiye.','motivation.sys failed to load. skill issue.','talent not found (error 404). skill issue, bc.'];
+  var msgs=['Christmas.exe has stopped working. relatable.','aura.dll not found. checks out.','grass.exe was never installed. no notes.','motivation.sys failed to load. same.','talent not found (error 404). brutal but ok.'];
   var e=document.createElement('div');e.className='err';
   e.innerHTML='<div class="bar"><span>christmas.exe</span><button aria-label="close">X</button></div><div class="body">⚠️ '+msgs[errCount%msgs.length]+'</div>';
   e.style.left=Math.max(8,Math.random()*(innerWidth-260))+'px';
@@ -523,17 +529,36 @@ var moon=document.querySelector('.moon');
 moon.addEventListener('click',function(){
   play(boom);
   spawnSpark(innerWidth*.85,innerHeight*.12);
-  showToast('🖕 no bitches. go study, chutiye.');
+  showToast('🖕 touch grass. your call.');say('touch grass. your call');
 });
+
+/* free abuse button */
+var ABUSE=['kya ukhaad lega bc','nikal, pehli fursat mein nikal','tumse na ho payega, bc','chup ho ja aur padh le thoda','santa ne tumhara naam blocklist me daal diya hai','touch some grass. doctor recommended','you are the reason the group chat goes silent','skill issue ki bhi limit hoti hai, ye usse aage hai'];
+var abuseN=0;
+document.getElementById('abuse').addEventListener('click',function(){
+  play(airhorn);
+  say(ABUSE[abuseN++%ABUSE.length]);
+  showToast('volume was not a warning 🖕');
+});
+
+/* mute toggle */
+var muteBtn=document.createElement('button');muteBtn.className='muteBtn';muteBtn.setAttribute('aria-label','toggle sound');muteBtn.textContent='🔊';document.body.appendChild(muteBtn);
+muteBtn.addEventListener('click',function(){
+  audioOn=!audioOn;voiceOn=audioOn;
+  muteBtn.textContent=audioOn?'🔊':'🔇';
+  try{speechSynthesis.cancel()}catch(e){}
+});
+
+/* meme lane loop */
+var lane=document.querySelector('.lane');
+if(lane)lane.innerHTML+=lane.innerHTML;
 
 /* reset */
 document.getElementById('again').addEventListener('click',function(){
   opened=false;trolled=false;openedCount=0;
   gift.classList.remove('opened','shaking');gift.style.pointerEvents='';
   reveal.hidden=true;reveal.classList.remove('show');
-  hint.textContent='TAP IT OR STAY MID. 🖕';
-  minis.forEach(function(b){b.classList.remove('gone');b.textContent='🎁'});
-  fortune.textContent='Each one hides a cursed prediction, chutiye.';
+  hint.textContent="tap it. or don't. see if i care 🖕";
   gift.scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'});
 });
 })();
